@@ -1,14 +1,30 @@
 class Flinktop < Formula
   desc "Terminal monitor for Apache Flink clusters over the REST API"
   homepage "https://github.com/heonny/flinktop"
-  url "https://github.com/heonny/flinktop/archive/refs/tags/v0.15.0.tar.gz"
-  sha256 "1cad89c70bebbc0061ae877090c459b1e53350497ae6c7500ae75c143f723711"
   license "Apache-2.0"
 
-  depends_on "rust" => :build
+  on_macos do
+    depends_on arch: :arm64
+
+    on_arm do
+      url "https://github.com/heonny/flinktop/releases/download/v0.15.0/flinktop-v0.15.0-aarch64-apple-darwin.tar.gz"
+      sha256 "9d8698481f6b5ffca99f396bdbe3674572662e014842c061a4a3b02f288f0653"
+    end
+  end
+
+  on_linux do
+    on_arm do
+      url "https://github.com/heonny/flinktop/releases/download/v0.15.0/flinktop-v0.15.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "2c82fa074e338880f3121deb7f66c5bdeb6649932cc78ce03a829dc0b317f951"
+    end
+    on_intel do
+      url "https://github.com/heonny/flinktop/releases/download/v0.15.0/flinktop-v0.15.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c28817cf4407d3c6d2d172525b6e6b403b90ef25c82a31b355c6a54b1f118154"
+    end
+  end
 
   def install
-    system "cargo", "install", *std_cargo_args
+    bin.install "flinktop"
   end
 
   test do

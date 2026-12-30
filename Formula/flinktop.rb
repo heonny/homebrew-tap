@@ -7,19 +7,19 @@ class Flinktop < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/heonny/flinktop/releases/download/v0.15.0/flinktop-v0.15.0-aarch64-apple-darwin.tar.gz"
-      sha256 "9d8698481f6b5ffca99f396bdbe3674572662e014842c061a4a3b02f288f0653"
+      url "https://github.com/heonny/flinktop/releases/download/v0.16.0/flinktop-v0.16.0-aarch64-apple-darwin.tar.gz"
+      sha256 "bcb8830916a4d6de38e2fc2cc0f30ce2ecedaa99331604d96722ca59139ca2f3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/heonny/flinktop/releases/download/v0.15.0/flinktop-v0.15.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "2c82fa074e338880f3121deb7f66c5bdeb6649932cc78ce03a829dc0b317f951"
+      url "https://github.com/heonny/flinktop/releases/download/v0.16.0/flinktop-v0.16.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d74d2bcb6021fe615ec9ecb50046655f36c8d66bdfede7f90634a7db3a4b9da7"
     end
     on_intel do
-      url "https://github.com/heonny/flinktop/releases/download/v0.15.0/flinktop-v0.15.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "c28817cf4407d3c6d2d172525b6e6b403b90ef25c82a31b355c6a54b1f118154"
+      url "https://github.com/heonny/flinktop/releases/download/v0.16.0/flinktop-v0.16.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "3b1d3cd0fb79f2e3530579eef119dc7ac0fb226b2064797e8b04ddad3dad03cd"
     end
   end
 
